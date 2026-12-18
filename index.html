@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Scrollege</title>
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="icon-192.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="icon-192.png?v=2">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Scrollege">
@@ -44,7 +44,7 @@ button:focus-visible{outline:3px solid currentColor;outline-offset:3px}
 #app::before{content:"";position:absolute;top:0;left:0;right:0;height:calc(env(safe-area-inset-top) + 8px);background:var(--ink);z-index:9;pointer-events:none}
 .row1{display:flex;align-items:center;justify-content:space-between;padding:0 16px 10px}
 .mark{display:flex;align-items:center;gap:8px;font-family:var(--f-display);font-weight:800;font-size:23px;letter-spacing:-.03em;line-height:1}
-.mark svg{width:26px;height:26px}
+.mark .owl{width:26px;height:34px;background:url(owl-mark.png) center/contain no-repeat;flex:none}
 .hud{display:flex;align-items:center;gap:8px;background:var(--ink);color:var(--white);border-radius:99px;padding:7px 12px 7px 10px;font-size:13px;font-weight:600;font-variant-numeric:tabular-nums}
 .hud svg{width:16px;height:16px;fill:var(--yellow)}
 .hud b{font-family:var(--f-display);font-size:16px;font-weight:800}
@@ -68,7 +68,7 @@ button:focus-visible{outline:3px solid currentColor;outline-offset:3px}
 <header id="top">
   <div class="row1">
     <div class="mark">
-      <svg viewBox="0 0 28 28" aria-hidden="true"><rect x="7" y="2" width="19" height="19" rx="5" fill="#14101F" opacity=".35"/><rect x="4" y="5" width="19" height="19" rx="5" fill="#14101F" opacity=".6"/><rect x="1" y="8" width="19" height="19" rx="5" fill="#14101F"/></svg>
+      <span class="owl" aria-hidden="true"></span>
       <span>Scrollege</span>
     </div>
     <div class="hud" title="Streak und Tagesziel">
