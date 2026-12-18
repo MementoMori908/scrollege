@@ -39,7 +39,7 @@ button:focus-visible{outline:3px solid currentColor;outline-offset:3px}
 
 <style>
 #app{position:relative;height:100%;overflow:hidden}
-#top{position:absolute;top:0;left:0;right:0;z-index:5;padding:calc(env(safe-area-inset-top) + 10px) 0 6px;pointer-events:none}
+#top{position:absolute;top:0;left:0;right:0;z-index:5;padding:calc(env(safe-area-inset-top) + 10px) 0 6px;background:var(--hc,var(--orange));transition:background-color .35s;pointer-events:none}
 #top>*{pointer-events:auto}
 .row1{display:flex;align-items:center;justify-content:space-between;padding:0 16px 10px}
 .mark{display:flex;align-items:center;gap:8px;font-family:var(--f-display);font-weight:800;font-size:23px;letter-spacing:-.03em;line-height:1}
@@ -84,7 +84,7 @@ button:focus-visible{outline:3px solid currentColor;outline-offset:3px}
 #feed{height:100%;overflow-y:auto;overflow-x:hidden;scroll-snap-type:y mandatory;overscroll-behavior:contain;scrollbar-width:none;-webkit-overflow-scrolling:touch}
 #feed::-webkit-scrollbar{display:none}
 .card{position:relative;box-sizing:border-box;height:100%;scroll-snap-align:start;background:var(--c);
-  background-image:radial-gradient(110% 50% at 100% 0%,rgba(255,255,255,.38) 0%,transparent 62%),linear-gradient(160deg,var(--c) 0%,var(--c) 38%,var(--c2) 100%);
+  background-image:linear-gradient(160deg,var(--c) 0%,var(--c) 38%,var(--c2) 100%);
   display:flex;flex-direction:column;padding:calc(env(safe-area-inset-top) + 118px) 22px calc(env(safe-area-inset-bottom) + 96px);user-select:none;-webkit-user-select:none}
 .inner{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center;gap:18px;padding-right:0;overflow:hidden}
 .inner::-webkit-scrollbar{display:none}
@@ -266,6 +266,7 @@ var io=new IntersectionObserver(function(es){
     var c=e.target,id=c.dataset.id;
     if(e.isIntersecting&&e.intersectionRatio>=0.6){
       c.classList.add('in');
+      try{var hc=getComputedStyle(c).getPropertyValue('--c').trim();if(hc)app.style.setProperty('--hc',hc)}catch(x){}
       if(id&&!seenT.has(id)&&!state.seen[id]){seenT.set(id,setTimeout(function(){seenT.delete(id);markSeen(id)},1000))}
       if(+c.dataset.i>=rendered-5&&rendered<list.length)renderMore();
     }else if(e.intersectionRatio<0.4){
