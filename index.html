@@ -41,6 +41,7 @@ button:focus-visible{outline:3px solid currentColor;outline-offset:3px}
 #app{position:relative;height:100%;overflow:hidden}
 #top{position:absolute;top:0;left:0;right:0;z-index:5;padding:calc(env(safe-area-inset-top) + 10px) 0 6px;background:var(--hc,var(--orange));transition:background-color .35s;pointer-events:none}
 #top>*{pointer-events:auto}
+#app::before{content:"";position:absolute;top:0;left:0;right:0;height:env(safe-area-inset-top);background:var(--ink);z-index:9;pointer-events:none}
 .row1{display:flex;align-items:center;justify-content:space-between;padding:0 16px 10px}
 .mark{display:flex;align-items:center;gap:8px;font-family:var(--f-display);font-weight:800;font-size:23px;letter-spacing:-.03em;line-height:1}
 .mark svg{width:26px;height:26px}
