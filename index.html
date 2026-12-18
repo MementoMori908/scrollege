@@ -279,8 +279,9 @@ function markSeen(id){
   state.seen[id]=1;var k=dk(new Date());state.days[k]=(state.days[k]||0)+1;
   updateHud();scheduleSave();
 }
+var SESS=String(Math.random());
 function buildList(){
-  var r=rng(hash(dk(new Date())+filter));
+  var r=rng(hash(SESS+filter));
   var sh=function(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(r()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a};
   var pool=all.filter(function(c){return filter==='all'||c.ch===filter});
   var started={};pool.forEach(function(c){if(c.series&&state.seen[c.id])started[c.series]=1});
