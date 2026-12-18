@@ -39,9 +39,9 @@ button:focus-visible{outline:3px solid currentColor;outline-offset:3px}
 
 <style>
 #app{position:relative;height:100%;overflow:hidden}
-#top{position:absolute;top:0;left:0;right:0;z-index:5;padding:calc(env(safe-area-inset-top) + 10px) 0 6px;background:var(--hc,var(--orange));transition:background-color .35s;pointer-events:none}
+#top{position:absolute;top:0;left:0;right:0;z-index:5;padding:calc(env(safe-area-inset-top) + 28px) 0 6px;background:var(--hc,var(--orange));transition:background-color .35s;pointer-events:none}
 #top>*{pointer-events:auto}
-#app::before{content:"";position:absolute;top:0;left:0;right:0;height:env(safe-area-inset-top);background:var(--ink);z-index:9;pointer-events:none}
+#app::before{content:"";position:absolute;top:0;left:0;right:0;height:calc(env(safe-area-inset-top) + 8px);background:var(--ink);z-index:9;pointer-events:none}
 .row1{display:flex;align-items:center;justify-content:space-between;padding:0 16px 10px}
 .mark{display:flex;align-items:center;gap:8px;font-family:var(--f-display);font-weight:800;font-size:23px;letter-spacing:-.03em;line-height:1}
 .mark svg{width:26px;height:26px}
@@ -86,7 +86,7 @@ button:focus-visible{outline:3px solid currentColor;outline-offset:3px}
 #feed::-webkit-scrollbar{display:none}
 .card{position:relative;box-sizing:border-box;height:100%;scroll-snap-align:start;background:var(--c);
   background-image:linear-gradient(160deg,var(--c) 0%,var(--c) 38%,var(--c2) 100%);
-  display:flex;flex-direction:column;padding:calc(env(safe-area-inset-top) + 118px) 22px calc(env(safe-area-inset-bottom) + 96px);user-select:none;-webkit-user-select:none}
+  display:flex;flex-direction:column;padding:calc(env(safe-area-inset-top) + 136px) 22px calc(env(safe-area-inset-bottom) + 96px);user-select:none;-webkit-user-select:none}
 .inner{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center;gap:18px;padding-right:0;overflow:hidden}
 .inner::-webkit-scrollbar{display:none}
 .card.long .inner{justify-content:flex-start;gap:12px;padding-right:0;padding-bottom:0}
