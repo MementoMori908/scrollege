@@ -63,7 +63,7 @@ button:focus-visible{outline:3px solid currentColor;outline-offset:3px}
 .chip[aria-pressed=true]{background:var(--ink);color:var(--white)}
 .cdot{width:9px;height:9px;border-radius:50%;background:var(--c);box-shadow:0 0 0 1.5px var(--ink)}
 .chip[aria-pressed=true] .cdot{box-shadow:0 0 0 1.5px var(--white)}
-#app[data-view=saved] #top{display:none}
+#app[data-view=saved] #top,#app[data-view=about] #top{display:none}
 </style>
 <header id="top">
   <div class="row1">
@@ -138,9 +138,15 @@ h2{margin:0;font-family:var(--f-display);font-weight:800;font-size:clamp(30px,9v
 <style>
 #toast{position:absolute;z-index:6;left:50%;top:calc(env(safe-area-inset-top) + 106px);transform:translateX(-50%);background:var(--ink);color:var(--white);border:0;border-radius:99px;padding:10px 16px;font-size:13px;font-weight:600;box-shadow:0 8px 22px rgba(20,16,31,.3);white-space:nowrap}
 #nav{position:absolute;z-index:8;left:50%;bottom:calc(env(safe-area-inset-bottom) + 16px);transform:translateX(-50%);display:flex;gap:4px;background:var(--ink);padding:5px;border-radius:99px;box-shadow:0 8px 24px rgba(20,16,31,.35)}
-#nav button{border:0;background:transparent;color:var(--white);opacity:.6;border-radius:99px;padding:11px 20px;font-size:14px;font-weight:600;display:flex;align-items:center;gap:8px}
+#nav button{border:0;background:transparent;color:var(--white);opacity:.6;border-radius:99px;padding:11px 16px;font-size:14px;font-weight:600;display:flex;align-items:center;gap:8px}
 #nav button[aria-current=true]{opacity:1;background:rgba(255,255,255,.14)}
 #nav .n{background:var(--pink);color:var(--ink);border-radius:99px;min-width:20px;padding:1px 6px;font-size:12px;font-weight:700;text-align:center;font-variant-numeric:tabular-nums}
+#about{position:absolute;inset:0;z-index:7;background:var(--ink);color:var(--white);overflow-y:auto;padding:calc(env(safe-area-inset-top) + 28px) 22px calc(env(safe-area-inset-bottom) + 110px)}
+#about h1{margin:0 0 14px;font-family:var(--f-display);font-weight:800;font-size:38px;letter-spacing:-.03em}
+#about h2{margin:22px 0 6px;font-family:var(--f-display);font-weight:800;font-size:18px;letter-spacing:-.01em;color:var(--yellow,#FFE53D)}
+#about p{margin:0 0 10px;font-size:16px;line-height:1.5;opacity:.92;max-width:46ch}
+#about .owlbig{width:44px;height:58px;background:url(owl-mark.png) center/contain no-repeat;filter:invert(1);margin-bottom:10px}
+#about .legal{margin-top:26px;padding-top:14px;border-top:1px solid rgba(255,255,255,.18);font-size:13px;opacity:.65;line-height:1.5}
 #saved{position:absolute;inset:0;z-index:7;background:var(--ink);color:var(--white);overflow-y:auto;padding:calc(env(safe-area-inset-top) + 28px) 18px calc(env(safe-area-inset-bottom) + 100px)}
 #saved h1{margin:0 0 4px;font-family:var(--f-display);font-weight:800;font-size:38px;letter-spacing:-.03em}
 #saved .sub{margin:0 0 20px;font-size:14px;opacity:.7}
@@ -160,9 +166,24 @@ h2{margin:0;font-family:var(--f-display);font-weight:800;font-size:clamp(30px,9v
   <p class="sub" id="savedSub"></p>
   <div id="savedList"></div>
 </section>
+<section id="about" hidden aria-label="Über Scrollege">
+  <div class="owlbig" aria-hidden="true"></div>
+  <h1>Über Scrollege</h1>
+  <p>Scrollege ist ein kleiner Lern-Feed für zwischendurch. Eine Karte, ein Gedanke, ein Merksatz. Statt endlos zu scrollen, nimmst du jeden Tag ein paar Impulse mit, die dir bei Arbeit, Beratung, Finanzen, KI, Menschen und Kreativität weiterhelfen.</p>
+  <h2>Woher kommen die Inhalte?</h2>
+  <p>Die Karten fassen Bücher, Studien und Methoden in eigenen Worten zusammen. Jede Karte nennt ihre Quelle. Wer tiefer einsteigen will, liest das Original.</p>
+  <h2>Mit Augenzwinkern, aber ohne Gewähr</h2>
+  <p>Die Impulse sind zur Orientierung gedacht und ersetzen keine Fachberatung. Zahlen und Studienergebnisse bitte in der Originalquelle prüfen, besonders bevor du sie weitergibst.</p>
+  <h2>Deine Daten</h2>
+  <p>Es gibt kein Konto und kein Tracking. Streak, Herzen und gesehene Karten bleiben nur in deinem Browser auf deinem Gerät.</p>
+  <h2>Feedback</h2>
+  <p>Idee, Fehler oder Wunschthema? Sag Felix einfach direkt Bescheid.</p>
+  <p class="legal">Scrollege ist ein privates Lernprojekt von Felix Ehrenfels und steht in keiner Verbindung zu seinem Arbeitgeber.<br>© 2026 Felix Ehrenfels. Texte sind eigene Zusammenfassungen, Rechte an den genannten Werken liegen bei den jeweiligen Urhebern.</p>
+</section>
 <nav id="nav" aria-label="Ansicht">
   <button id="navFeed" aria-current="true">Feed</button>
   <button id="navSaved" aria-current="false">Gemerkt <span class="n" id="navN">0</span></button>
+  <button id="navAbout" aria-current="false">Über</button>
 </nav>
 
 </div>
@@ -381,12 +402,13 @@ function renderSaved(){
   });
 }
 function setView(v){
-  view=v;app.dataset.view=v;$('#saved').hidden=v!=='saved';
+  view=v;app.dataset.view=v;$('#saved').hidden=v!=='saved';$('#about').hidden=v!=='about';$('#navAbout').setAttribute('aria-current',String(v==='about'));
   $('#navFeed').setAttribute('aria-current',String(v==='feed'));$('#navSaved').setAttribute('aria-current',String(v==='saved'));
   if(v==='saved')renderSaved();
 }
 $('#navFeed').addEventListener('click',function(){setView('feed')});
 $('#navSaved').addEventListener('click',function(){setView('saved')});
+$('#navAbout').addEventListener('click',function(){setView('about')});
 
 /* ---------- chips ---------- */
 (function(){
