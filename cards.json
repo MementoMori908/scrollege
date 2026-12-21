@@ -6972,12 +6972,12 @@
  },
  {
   "batch": "2026-W52",
-  "body": "Laut IHK Frankfurt gelten die Pflichten für eigenständige Hochrisiko-Systeme nach dem KI-Omnibus erst ab 2. August 2028, für KI in regulierten Produkten ab 2. Dezember 2027. Die Pflicht zur KI-Kompetenz wird abgeschwächt: Statt Erfolgspflicht gilt eine Förderpflicht. Prüfe Details im Rechtstext, die Auslegung entwickelt sich.",
+  "body": "Laut EU-Kommission gelten die Pflichten für Hochrisiko-Systeme nach Anhang III, dazu zählt auch KI im Personalwesen, nach dem KI-Omnibus erst ab 2. Dezember 2027. Für KI in regulierten Produkten (Anhang I) gilt der 2. August 2028. Die Anforderungen zur KI-Kompetenz werden vereinfacht. Prüfe Details im Rechtstext, die Auslegung entwickelt sich.",
   "ch": "ki",
   "id": "2026w52-765",
   "level": "Studie",
   "n": 765,
-  "source": "Verordnung (EU) 2026/1744 (KI-Omnibus), laut IHK Frankfurt",
+  "source": "Europäische Kommission, AI Omnibus enters into force (2026); Verordnung (EU) 2026/1744",
   "takeaway": "Merke die Fristen, aber starte die Vorbereitung früh.",
   "title": "Der KI-Omnibus schiebt die Hochrisiko-Fristen."
  },
