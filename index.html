@@ -32,6 +32,7 @@ button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:tra
 button:focus-visible{outline:3px solid currentColor;outline-offset:3px}
 .ch-arbeit{--c:var(--orange);--c2:#FFC23D} .ch-consulting{--c:var(--cyan);--c2:#7C9CFF} .ch-finance{--c:var(--lime);--c2:#3DE8B0}
 .ch-ki{--c:var(--violet);--c2:#FF8AD8} .ch-mensch{--c:var(--pink);--c2:#FF9A5C} .ch-kreativ{--c:var(--yellow);--c2:#FF9AA8}
+.ch-natur{--c:#4ADE80;--c2:#B8F27A} .ch-weltraum{--c:#7C8CFF;--c2:#C79BFF} .ch-physik{--c:#FF5D73;--c2:#FFA24D}
 </style>
 </head>
 <body>
@@ -170,7 +171,7 @@ h2{margin:0;font-family:var(--f-display);font-weight:800;font-size:clamp(30px,9v
   <div class="owlbig" aria-hidden="true"></div>
   <h1>Über Scrollege</h1>
   <p>Ich habe Scrollege gebaut, weil ich gern lerne, aber zu viel Zeit mit Doomscrollen verbringe. Jetzt landet mein Scrollen wenigstens bei Ideen, die mich weiterbringen.</p>
-  <p>Scrollege ist ein kleiner Lern-Feed für zwischendurch. Eine Karte, ein Gedanke, ein Merksatz. Statt endlos zu scrollen, nimmst du jeden Tag ein paar Impulse mit, die dir bei Arbeit, Beratung, Finanzen, KI, Menschen und Kreativität weiterhelfen.</p>
+  <p>Scrollege ist ein kleiner Lern-Feed für zwischendurch. Eine Karte, ein Gedanke, ein Merksatz. Statt endlos zu scrollen, nimmst du jeden Tag ein paar Impulse mit, die dir bei Arbeit, Beratung, Finanzen, KI, Menschen, Kreativität, Natur, Weltraum und Physik weiterhelfen.</p>
   <h2>Jede Woche neu</h2>
   <p>Jeden Sonntagabend kommen automatisch frische Karten dazu. Schließ die App einmal komplett und öffne sie neu, dann sind sie da.</p>
   <h2>Woher kommen die Inhalte?</h2>
@@ -194,7 +195,7 @@ h2{margin:0;font-family:var(--f-display);font-weight:800;font-size:clamp(30px,9v
 <script>
 (function(){
 'use strict';
-var CH={arbeit:'Arbeit & Führung',consulting:'Consulting & Business',finance:'Finance & Wirtschaft',ki:'KI, Daten & Bauen',mensch:'Mensch & Denken',kreativ:'Kreativität, Design & UX'};
+var CH={arbeit:'Arbeit & Führung',consulting:'Consulting & Business',finance:'Finance & Wirtschaft',ki:'KI, Daten & Bauen',mensch:'Mensch & Denken',kreativ:'Kreativität, Design & UX',natur:'Natur & Umwelt',weltraum:'Weltraum & Kosmos',physik:'Physik & Naturgesetze'};
 var GOAL=8, CHUNK=40, LS='scrollege-state';
 var HEART='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>';
 var DEMO=[

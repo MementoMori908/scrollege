@@ -7492,5 +7492,605 @@
   ],
   "takeaway": "Teste die Idee, bevor du die Technik baust.",
   "title": "Der Zauberer von Oz: Technik erst simulieren."
+ },
+ {
+  "batch": "2026-W52",
+  "body": "Peter Wohlleben beschreibt Bäume als soziale Wesen, die über Wurzeln und Pilzgeflechte Stoffe und Signale austauschen. Das Buch machte den Wald zum Gesprächsthema. Fachleute kritisieren die Vermenschlichung. Eine Analyse von Karst und Kolleginnen (2023) hielt viele Aussagen zu Nährstoffaustausch über Pilznetze für überinterpretiert.",
+  "ch": "natur",
+  "id": "2026w52-803",
+  "level": "Buchimpuls",
+  "n": 803,
+  "source": "Peter Wohlleben, Das geheime Leben der Bäume (Ludwig, 2015)",
+  "takeaway": "Begeisterung ist erlaubt, Belege bleiben Pflicht.",
+  "title": "Der Wald ist ein Netz, aber wie dicht?"
+ },
+ {
+  "batch": "2026-W52",
+  "body": "Merlin Sheldrake führt durch die Welt der Pilze: Myzel durchzieht Böden, zersetzt Totes, geht Partnerschaften mit Pflanzenwurzeln ein und liefert Hefen für Brot und Bier. Er will zeigen, wie wenig wir über diese Lebewesen wissen. Das Buch fasst Forschung populär zusammen, einzelne Deutungen sind Gedankenspiele.",
+  "ch": "natur",
+  "id": "2026w52-804",
+  "level": "Buchimpuls",
+  "n": 804,
+  "source": "Merlin Sheldrake, Entangled Life (Random House, 2020)",
+  "takeaway": "Schau auf das Netz unter deinen Füßen.",
+  "title": "Pilze sind die stillen Ingenieure der Erde."
+ },
+ {
+  "batch": "2026-W52",
+  "body": "Robin Wall Kimmerer verbindet als Botanikerin und Angehörige der Potawatomi Pflanzenkunde mit indigenem Wissen. Zentral ist die ehrenvolle Ernte: Nimm nur, was dir angeboten wird, nie mehr als die Hälfte, und danke dafür. Das Buch ist ein Essayband, kein Lehrbuch, seine Kraft liegt in den Geschichten.",
+  "ch": "natur",
+  "id": "2026w52-805",
+  "level": "Buchimpuls",
+  "n": 805,
+  "source": "Robin Wall Kimmerer, Braiding Sweetgrass (Milkweed Editions, 2013)",
+  "takeaway": "Denk Nutzung als Beziehung, nicht als Einbahnstraße.",
+  "title": "Nimm nur, was du brauchst, und gib etwas zurück."
+ },
+ {
+  "batch": "2026-W52",
+  "body": "David Attenborough blickt in seinem Zeugnis auf sein Leben zurück. Nach seinen Angaben sank der Anteil unberührter Wildnis von etwa zwei Dritteln im Jahr 1937 auf gut ein Drittel heute. Das Buch ist persönlich und politisch zugleich und schlägt Maßnahmen vor, etwa weniger Fleisch und mehr Schutzgebiete.",
+  "ch": "natur",
+  "id": "2026w52-806",
+  "level": "Buchimpuls",
+  "n": 806,
+  "source": "David Attenborough, A Life on Our Planet (Ebury Press, 2020)",
+  "takeaway": "Frag, was frühere Generationen noch als normal erlebten.",
+  "title": "Was wir für normal halten, verschiebt sich mit jeder Generation."
+ },
+ {
+  "batch": "2026-W52",
+  "body": "Elizabeth Kolbert reist zu Orten, an denen Arten verschwinden, von Korallenriffen bis zu Fledermaushöhlen. Ihre These: Wir erleben ein sechstes Massenaussterben, und diesmal löst der Mensch es aus. Das Buch erhielt 2015 den Pulitzer-Preis. Der Begriff Massenaussterben bleibt eine Einordnung, die unter Fachleuten diskutiert wird.",
+  "ch": "natur",
+  "id": "2026w52-807",
+  "level": "Buchimpuls",
+  "n": 807,
+  "source": "Elizabeth Kolbert, The Sixth Extinction (Henry Holt, 2014)",
+  "takeaway": "Sieh Artenverlust als Systemproblem, nicht als Einzelfall.",
+  "title": "Das Artensterben hat heute einen Verursacher."
+ },
+ {
+  "batch": "2026-W52",
+  "body": "Hallmann und Kolleginnen werteten Fänge in 63 Schutzgebieten in Deutschland aus. Zwischen 1989 und 2016 sank die Biomasse fliegender Insekten um über 75 Prozent. Grenze: Die Daten stammen aus Deutschland und aus Fallen, die Ursachen konnte die Studie nicht eindeutig klären, Landnutzung gilt als Kandidat.",
+  "ch": "natur",
+  "id": "2026w52-808",
+  "level": "Studie",
+  "n": 808,
+  "source": "Hallmann u. a., PLOS ONE (2017)",
+  "takeaway": "Schau auf Daten über lange Zeiträume.",
+  "title": "Über 75 Prozent weniger Fluginsekten in 27 Jahren."
+ },
+ {
+  "batch": "2026-W52",
+  "body": "Rosenberg und Kolleginnen kombinierten Zähldaten und Radardaten. Seit 1970 ist die Zahl der Vögel in Nordamerika um knapp drei Milliarden gesunken, das sind rund 29 Prozent. Besonders betroffen sind häufige Arten wie Singvögel. Grenze: Die Hochrechnung beruht auf Modellen, sie zeigt aber die Richtung klar.",
+  "ch": "natur",
+  "id": "2026w52-809",
+  "level": "Studie",
+  "n": 809,
+  "source": "Rosenberg u. a., Decline of the North American avifauna (Science, 2019)",
+  "takeaway": "Auch häufige Arten können schnell weniger werden.",
+  "title": "Nordamerika hat knapp drei Milliarden Vögel verloren."
+ },
+ {
+  "batch": "2026-W52",
+  "body": "Estes und Kolleginnen sammelten Belege, dass der Verlust großer Raubtiere Kaskaden auslöst: Mehr Pflanzenfresser, weniger Pflanzen, veränderte Landschaften. Bekannte Beispiele sind Seeotter und Seetang. Grenze: Wie stark die Kaskaden in einzelnen Gebieten ausfallen, etwa bei den Wölfen im Yellowstone, ist unter Fachleuten umstritten.",
+  "ch": "natur",
+  "id": "2026w52-810",
+  "level": "Studie",
+  "n": 810,
+  "source": "Estes u. a., Trophic Downgrading of Planet Earth (Science, 2011)",
+  "takeaway": "Ein fehlendes Glied kann das Gefüge verschieben.",
+  "title": "Raubtiere formen ganze Ökosysteme."
+ },
+ {
+  "batch": "2026-W52",
+  "body": "Bastin und Kolleginnen schätzten per Satellitenbild und Modell, dass auf rund 0,9 Milliarden Hektar zusätzlicher Wald möglich wäre. Die Zahl löste viel Aufmerksamkeit aus. Mehrere Fachleute warnten, die Studie überschätze das Potenzial, weil sie Böden und Grasland falsch einordne und Klimawirkung vereinfache.",
+  "ch": "natur",
+  "id": "2026w52-811",
+  "level": "Studie",
+  "n": 811,
+  "source": "Bastin u. a., The global tree restoration potential (Science, 2019)",
+  "takeaway": "Behandle große Zahlen aus Modellen mit Vorsicht.",
+  "title": "Wie viel Wald könnte die Erde noch tragen?"
+ },
+ {
+  "batch": "2026-W52",
+  "body": "Roger Ulrich verglich Patientinnen und Patienten nach einer Operation: Wer aus dem Fenster auf Bäume sah, blieb im Schnitt rund 0,7 Tage kürzer im Krankenhaus als Patienten mit Blick auf eine Mauer. Grenze: nur 46 Personen in einem Krankenhaus, spätere Studien stützen den Trend, aber mit kleineren Effekten.",
+  "ch": "natur",
+  "id": "2026w52-812",
+  "level": "Studie",
+  "n": 812,
+  "source": "Roger S. Ulrich, View through a window may influence recovery from surgery (Science, 1984)",
+  "takeaway": "Natur im Blickfeld ist mehr als Dekoration.",
+  "title": "Der Blick auf Bäume beschleunigte die Genesung."
+ },
+ {
+  "batch": "2026-W52",
+  "body": "Shinrin Yoku bedeutet, sich bewusst im Wald aufzuhalten, ohne Ziel und ohne Leistung. Studien aus Japan verbinden das mit niedrigerem Stress. Die Belege sind überwiegend kleine Studien, aber der Aufwand ist gering. Es geht um Wahrnehmen und Atmen, nicht um Kilometer.",
+  "ch": "natur",
+  "id": "2026w52-813",
+  "level": "Methode",
+  "n": 813,
+  "source": "Qing Li, Forest Bathing (Viking, 2018)",
+  "steps": [
+   "Handy auf lautlos stellen.",
+   "Langsam gehen und stehen bleiben, wo es dich zieht.",
+   "Nacheinander hören, riechen, sehen und fühlen.",
+   "Mindestens 20 Minuten bleiben.",
+   "Zum Schluss einen Satz notieren."
+  ],
+  "takeaway": "Geh ohne Ziel und mit allen Sinnen.",
+  "title": "Waldbaden: Draußen langsam werden."
+ },
+ {
+  "batch": "2026-W52",
+  "body": "Bei iNaturalist machst du ein Foto, die Gemeinschaft und die App schlagen die Art vor, und dein Fund wird Teil von Forschungsdaten. Solche Bürgerwissenschaft ergänzt Zählprogramme. Grenze: Bestimmungen sind Vorschläge, seltene oder schwierige Arten sollten Fachleute bestätigen.",
+  "ch": "natur",
+  "id": "2026w52-814",
+  "level": "Methode",
+  "n": 814,
+  "source": "iNaturalist, Praxis der Bürgerwissenschaft",
+  "steps": [
+   "App installieren und Konto anlegen.",
+   "Eine Pflanze oder ein Tier aus mehreren Winkeln fotografieren.",
+   "Ort und Datum prüfen.",
+   "Artvorschlag lesen und mit Merkmalen vergleichen.",
+   "Fund hochladen und auf Bestätigung achten."
+  ],
+  "takeaway": "Wer genau hinsieht, liefert echte Daten.",
+  "title": "Eine App, ein Foto, ein Name: Arten beobachten."
+ },
+ {
+  "batch": "2026-W52",
+  "body": "Bei der Stunde der Gartenvögel des NABU zählst du eine Stunde lang Vögel an einem Ort und notierst pro Art die höchste Zahl, die du gleichzeitig siehst. So zählst du keinen Vogel doppelt. Aus vielen Meldungen entsteht ein Bild der Bestände. Grenze: Wetter und Tageszeit beeinflussen die Ergebnisse.",
+  "ch": "natur",
+  "id": "2026w52-815",
+  "level": "Methode",
+  "n": 815,
+  "source": "NABU, Stunde der Gartenvögel (Zählmethode)",
+  "steps": [
+   "Ruhigen Beobachtungsplatz wählen.",
+   "Eine Stunde lang notieren.",
+   "Pro Art nur die höchste gleichzeitig gesehene Zahl eintragen.",
+   "Vögel im Überflug nicht mitzählen.",
+   "Ergebnis melden."
+  ],
+  "takeaway": "Zähle die höchste gleichzeitige Zahl, nicht die Summe.",
+  "title": "Eine Stunde Vögel zählen im eigenen Garten."
+ },
+ {
+  "batch": "2026-W52",
+  "body": "Phänologie beobachtet wiederkehrende Phasen bei Pflanzen, etwa Blattaustrieb, Blüte und Fruchtreife. Weil sie vom Wetter abhängen, zeigen langjährige Reihen, wie sich das Klima ändert. In Deutschland sammelt der Deutsche Wetterdienst solche Meldungen. Grenze: Einzelne Jahre schwanken, erst viele Jahre zeigen den Trend.",
+  "ch": "natur",
+  "id": "2026w52-816",
+  "level": "Methode",
+  "n": 816,
+  "source": "Praxis der Phänologie, Deutscher Wetterdienst",
+  "steps": [
+   "Eine gut erkennbare Pflanze in Reichweite wählen.",
+   "Phasen festlegen, etwa Blattaustrieb und Blüte.",
+   "Regelmäßig prüfen und Datum notieren.",
+   "Jahr für Jahr vergleichen.",
+   "Auffälligkeiten mit dem Wetter abgleichen."
+  ],
+  "takeaway": "Dieselbe Pflanze, derselbe Ort, jedes Jahr.",
+  "title": "Phänologie: Die Natur als Kalender lesen."
+ },
+ {
+  "batch": "2026-W52",
+  "body": "Jon Young empfiehlt den Sit Spot: Du suchst dir einen festen Platz draußen und sitzt dort regelmäßig still. Mit der Zeit erkennst du Wege, Stimmen und Tageszeiten. Es ist eine Übung in Aufmerksamkeit, keine Studienmethode. Grenze: Der Nutzen ist Erfahrungsbericht und hängt von dir ab.",
+  "ch": "natur",
+  "id": "2026w52-817",
+  "level": "Methode",
+  "n": 817,
+  "source": "Jon Young, Coyote's Guide to Connecting with Nature (OWLink Media, 2010)",
+  "steps": [
+   "Einen sicheren Platz in der Nähe wählen.",
+   "Zehn Minuten still sitzen.",
+   "Nur beobachten, nichts verändern.",
+   "Notieren, was du hörst und siehst.",
+   "Mehrmals pro Woche wiederkommen."
+  ],
+  "takeaway": "Wer oft am selben Ort sitzt, sieht mehr.",
+  "title": "Dein Sitzplatz: ein Ort, jeden Tag."
+ },
+ {
+  "batch": "2026-W52",
+  "body": "Carl Sagan nimmt ein Foto der Raumsonde Voyager 1 aus dem Jahr 1990 zum Anlass: Aus rund sechs Milliarden Kilometern erscheint die Erde als winziger Punkt. Sein Essay zieht daraus Demut und Verantwortung. Das Buch verbindet Wissenschaft mit Haltung, die Argumente sind eher philosophisch als technisch.",
+  "ch": "weltraum",
+  "id": "2026w52-818",
+  "level": "Buchimpuls",
+  "n": 818,
+  "source": "Carl Sagan, Pale Blue Dot (Random House, 1994)",
+  "takeaway": "Betrachte große Probleme aus großer Entfernung.",
+  "title": "Die Erde ist ein Pixel in einem Sonnenstrahl."
+ },
+ {
+  "batch": "2026-W52",
+  "body": "Janna Levin erzählt die Geschichte der Suche nach Gravitationswellen und der Menschen hinter dem Detektor LIGO. Es ging um Geduld, Streit über Methoden und Messungen an der Grenze des Machbaren. Das Buch ist erzählerisch, Fachbegriffe werden dabei verständlich erklärt.",
+  "ch": "weltraum",
+  "id": "2026w52-819",
+  "level": "Buchimpuls",
+  "n": 819,
+  "source": "Janna Levin, Black Hole Blues (Knopf, 2016)",
+  "takeaway": "Große Entdeckungen brauchen oft einen sehr langen Atem.",
+  "title": "Gravitationswellen waren eine jahrzehntelange Wette."
+ },
+ {
+  "batch": "2026-W52",
+  "body": "Katie Mack erklärt fünf Szenarien: Big Crunch, Wärmetod, Big Rip, Vakuumzerfall und Bounce. Welches eintritt, hängt von Eigenschaften der Dunklen Energie und der Physik des Vakuums ab, die wir nicht kennen. Das Buch ist unterhaltsam geschrieben und macht Unsicherheit sichtbar.",
+  "ch": "weltraum",
+  "id": "2026w52-820",
+  "level": "Buchimpuls",
+  "n": 820,
+  "source": "Katie Mack, The End of Everything (Scribner, 2020)",
+  "takeaway": "Zeige, wo die Wissenschaft Unsicherheit offen lässt.",
+  "title": "Wie das Universum enden könnte, und warum offen ist, wie."
+ },
+ {
+  "batch": "2026-W52",
+  "body": "Mary Roach fragt, was Menschen auf langen Raumflügen wirklich aushalten müssen: Schwerelosigkeit, Enge, Hygiene, Isolation und Langeweile. Das Buch ist humorvoll und gründlich recherchiert, mit Interviews bei Raumfahrtbehörden. Es zeigt, dass die Technik nur ein Teil des Problems ist.",
+  "ch": "weltraum",
+  "id": "2026w52-821",
+  "level": "Buchimpuls",
+  "n": 821,
+  "source": "Mary Roach, Packing for Mars (W. W. Norton, 2010)",
+  "takeaway": "Plane bei großen Projekten die menschlichen Bedürfnisse mit.",
+  "title": "Raumfahrt ist auch eine Frage der Verdauung."
+ },
+ {
+  "batch": "2026-W52",
+  "body": "Nathalia Holt erzählt, wie eine Gruppe von Frauen beim Jet Propulsion Laboratory Bahnen und Daten per Hand berechnete, lange bevor Computer das übernahmen. Das Buch macht sichtbar, wer zur Raumfahrtgeschichte beitrug, ohne in Lehrbüchern zu stehen. Es stützt sich auf Interviews und Archive.",
+  "ch": "weltraum",
+  "id": "2026w52-822",
+  "level": "Buchimpuls",
+  "n": 822,
+  "source": "Nathalia Holt, Rise of the Rocket Girls (Little, Brown, 2016)",
+  "takeaway": "Frag, wer die Arbeit erledigt, die niemand erwähnt.",
+  "title": "Hinter den Raketenbahnen standen Rechnerinnen."
+ },
+ {
+  "batch": "2026-W52",
+  "body": "Penzias und Wilson stießen 1965 in einer Hornantenne auf ein Rauschen von etwa 3 Kelvin, das aus allen Richtungen kam. Sie suchten erst Störquellen, sogar Taubenkot in der Antenne. Das Signal war die kosmische Hintergrundstrahlung, ein Echo des frühen Universums. Beide erhielten 1978 den Nobelpreis.",
+  "ch": "weltraum",
+  "id": "2026w52-823",
+  "level": "Studie",
+  "n": 823,
+  "source": "Penzias, Wilson, Astrophysical Journal (1965)",
+  "takeaway": "Prüfe Störungen, bevor du sie wegputzt.",
+  "title": "Ein Rauschen in der Antenne wurde zum Urknall-Echo."
+ },
+ {
+  "batch": "2026-W52",
+  "body": "Zwei Teams beobachteten ferne Supernovae vom Typ Ia, die lichtschwächer waren als erwartet. Daraus folgte, dass sich die Expansion beschleunigt. Dafür gab es 2011 den Nobelpreis für Riess, Perlmutter und Schmidt. Grenze: Messungen der Expansionsrate widersprechen sich teilweise, das nennt man Hubble-Spannung.",
+  "ch": "weltraum",
+  "id": "2026w52-824",
+  "level": "Studie",
+  "n": 824,
+  "source": "Riess u. a., Astronomical Journal (1998); Perlmutter u. a., Astrophysical Journal (1999)",
+  "takeaway": "Auch gesicherte Befunde können neue Fragen aufwerfen.",
+  "title": "Das Universum dehnt sich immer schneller aus."
+ },
+ {
+  "batch": "2026-W52",
+  "body": "Mayor und Queloz entdeckten 1995 mit Messungen der Sternbewegung einen Planeten um den Stern 51 Pegasi. Er umkreist ihn in gut vier Tagen, ein heißer Gasriese, den es nach damaliger Theorie nicht geben sollte. Dafür gab es 2019 den Nobelpreis. Heute kennt man Tausende Exoplaneten.",
+  "ch": "weltraum",
+  "id": "2026w52-825",
+  "level": "Studie",
+  "n": 825,
+  "source": "Mayor, Queloz, Nature (1995)",
+  "takeaway": "Überraschungen entstehen, wo Theorie und Messung zusammenstoßen.",
+  "title": "Der erste Planet um einen sonnenähnlichen Stern."
+ },
+ {
+  "batch": "2026-W52",
+  "body": "Am 14. September 2015 maß LIGO erstmals Gravitationswellen. Zwei Schwarze Löcher mit etwa 36 und 29 Sonnenmassen waren vor rund 1,3 Milliarden Jahren verschmolzen, dabei wurde Energie von etwa drei Sonnenmassen abgestrahlt. Die Veröffentlichung erschien 2016. Der Nobelpreis ging 2017 an Weiss, Barish und Thorne.",
+  "ch": "weltraum",
+  "id": "2026w52-826",
+  "level": "Studie",
+  "n": 826,
+  "source": "Abbott u. a., Physical Review Letters (2016)",
+  "takeaway": "Messen heißt manchmal, auf ein Signal von Atomkerngröße zu warten.",
+  "title": "Zwei Schwarze Löcher verschmolzen, und wir hörten es."
+ },
+ {
+  "batch": "2026-W52",
+  "body": "Die Event Horizon Telescope Collaboration veröffentlichte 2019 ein Bild des Schattens des Schwarzen Lochs in der Galaxie M87, rund 55 Millionen Lichtjahre entfernt, mit etwa 6,5 Milliarden Sonnenmassen. Es entstand aus Daten mehrerer Radioteleskope rund um die Erde. Grenze: Das Bild ist rekonstruiert, nicht fotografiert.",
+  "ch": "weltraum",
+  "id": "2026w52-827",
+  "level": "Studie",
+  "n": 827,
+  "source": "Event Horizon Telescope Collaboration, Astrophysical Journal Letters (2019)",
+  "takeaway": "Ein Bild kann das Ergebnis vieler Rechenschritte sein.",
+  "title": "Das erste Bild eines Schwarzen Lochs."
+ },
+ {
+  "batch": "2026-W52",
+  "body": "Frank Drake stellte 1961 eine Gleichung auf, die in Faktoren zerlegt, wie viele kommunizierende Zivilisationen es in unserer Galaxie geben könnte. Der Wert liegt weniger im Ergebnis als im Sortieren des Nichtwissens. Mehrere Faktoren sind um Größenordnungen unsicher, die Spannweite der Ergebnisse ist riesig.",
+  "ch": "weltraum",
+  "id": "2026w52-828",
+  "level": "Methode",
+  "n": 828,
+  "source": "Frank Drake, Drake-Gleichung (Green-Bank-Treffen, 1961)",
+  "steps": [
+   "Das Ergebnis in Faktoren zerlegen.",
+   "Für jeden Faktor eine Spanne schätzen.",
+   "Optimistische und pessimistische Werte multiplizieren.",
+   "Die Faktoren mit der größten Unsicherheit markieren.",
+   "Überlegen, welche Messung sie verringern würde."
+  ],
+  "takeaway": "Zerlege Unbekanntes in Faktoren, die du einzeln schätzen kannst.",
+  "title": "Wie viele Zivilisationen gibt es? Die Drake-Gleichung."
+ },
+ {
+  "batch": "2026-W52",
+  "body": "Der Polarstern steht fast genau über dem Nordpol des Himmels und zeigt grob die Nordrichtung. Er ist nicht besonders hell, aber du findest ihn über den Großen Wagen. Grenze: Du brauchst klare Sicht, und der Stern liegt je nach Standort unterschiedlich hoch, in Deutschland etwa auf Höhe des Breitengrads.",
+  "ch": "weltraum",
+  "id": "2026w52-829",
+  "level": "Methode",
+  "n": 829,
+  "source": "Praxis der Himmelsbeobachtung, Polarstern",
+  "steps": [
+   "Den Großen Wagen am Himmel suchen.",
+   "Die beiden hinteren Kastensterne verbinden.",
+   "Diese Strecke etwa fünfmal nach oben verlängern.",
+   "Den mäßig hellen Stern dort als Polarstern erkennen.",
+   "Daran Norden ablesen."
+  ],
+  "takeaway": "Mit dem Großen Wagen findest du Norden.",
+  "title": "Den Polarstern in fünf Schritten finden."
+ },
+ {
+  "batch": "2026-W52",
+  "body": "Bei der Transitmethode misst du die Helligkeit eines Sterns über die Zeit. Zieht ein Planet vor der Sternscheibe vorbei, fällt das Licht kurz ab. Die Tiefe des Einbruchs verrät die Größe, der Abstand zwischen den Einbrüchen die Umlaufzeit. Ein Jupiter vor unserer Sonne dimmt etwa ein Prozent, eine Erde nur etwa 0,008 Prozent.",
+  "ch": "weltraum",
+  "id": "2026w52-830",
+  "level": "Methode",
+  "n": 830,
+  "source": "William Borucki u. a., Kepler Mission (Science, 2010)",
+  "steps": [
+   "Die Helligkeit eines Sterns lange Zeit messen.",
+   "Nach regelmäßigen kleinen Einbrüchen suchen.",
+   "Den Abstand zwischen den Einbrüchen als Umlaufzeit lesen.",
+   "Aus der Tiefe den Planetenradius schätzen.",
+   "Mit zweiter Methode bestätigen."
+  ],
+  "takeaway": "Kleine regelmäßige Signale verraten große Strukturen.",
+  "title": "Planeten finden, indem du Sterne dunkler werden siehst."
+ },
+ {
+  "batch": "2026-W52",
+  "body": "Ein Maßstabsmodell macht Dimensionen erlebbar. Ist die Erde 1 Zentimeter groß, hat die Sonne etwa 1,1 Meter Durchmesser und steht rund 117 Meter entfernt. Der Mond kreist in etwa 30 Zentimetern Abstand. Meist erschrecken Menschen, wie leer der Raum ist. Grenze: Sehr weit entfernte Planeten sprengen jeden Platz.",
+  "ch": "weltraum",
+  "id": "2026w52-831",
+  "level": "Methode",
+  "n": 831,
+  "source": "Praxis der Astronomie-Vermittlung, Maßstabsmodell",
+  "steps": [
+   "Einen Maßstab festlegen, etwa Erde gleich 1 Zentimeter.",
+   "Durchmesser der Himmelskörper umrechnen.",
+   "Abstände in denselben Maßstab umrechnen.",
+   "Mit Alltagsgegenständen und Schritten nachbauen.",
+   "Überlegen, wie weit der nächste Stern wäre."
+  ],
+  "takeaway": "Skaliere, bis du es fühlst.",
+  "title": "Ein Modell des Sonnensystems im Maßstab 1 zu 1,3 Milliarden."
+ },
+ {
+  "batch": "2026-W52",
+  "body": "Licht braucht Zeit. Das Licht der Sonne ist etwa acht Minuten unterwegs, das des Sterns Proxima Centauri gut vier Jahre, das der Andromeda-Galaxie rund 2,5 Millionen Jahre. Was du siehst, ist also immer der Stand von damals. Mit dieser Rechnung gewinnst du ein Gefühl für Raum und Zeit zugleich. Grenze: Sie gilt für das, was Licht zeigt, nicht für das, was inzwischen passiert ist.",
+  "ch": "weltraum",
+  "id": "2026w52-832",
+  "level": "Methode",
+  "n": 832,
+  "source": "Astronomische Grundlagen, Lichtlaufzeit",
+  "steps": [
+   "Ein Objekt wählen und seine Entfernung nachschlagen.",
+   "Die Entfernung in Lichtjahren als Alter des Lichts lesen.",
+   "Dasselbe für zwei weitere Objekte tun.",
+   "Die drei Zeiten nebeneinanderlegen.",
+   "Überlegen, was sich dort seitdem geändert haben könnte."
+  ],
+  "takeaway": "Entfernung in Lichtjahren ist auch ein Zeitabstand.",
+  "title": "Jedes Licht ist ein Blick in die Vergangenheit."
+ },
+ {
+  "batch": "2026-W52",
+  "body": "Richard Feynman erklärt in vier Vorträgen, wie Licht und Elektronen nach der Quantenelektrodynamik funktionieren. Er benutzt Pfeile, deren Länge und Richtung zusammen Wahrscheinlichkeiten ergeben. Das Buch verzichtet auf Formeln, setzt aber Konzentration voraus, weil das Bild von Pfeilen ungewohnt bleibt.",
+  "ch": "physik",
+  "id": "2026w52-833",
+  "level": "Buchimpuls",
+  "n": 833,
+  "source": "Richard P. Feynman, QED: The Strange Theory of Light and Matter (Princeton University Press, 1985)",
+  "takeaway": "Ein gutes Bild ersetzt oft eine Formel.",
+  "title": "Licht als Pfeile: Quantenphysik ohne Formelwust."
+ },
+ {
+  "batch": "2026-W52",
+  "body": "Carlo Rovelli fasst Relativitätstheorie, Quantenmechanik, Kosmologie, Teilchen, Quantengravitation, Wärme und die Rolle des Menschen auf wenigen Seiten zusammen. Das Büchlein ist als Einstieg gedacht und beschreibt auch offene Fragen. Rovellis Lieblingsansatz, die Schleifenquantengravitation, ist nur eine von mehreren Kandidatinnen.",
+  "ch": "physik",
+  "id": "2026w52-834",
+  "level": "Buchimpuls",
+  "n": 834,
+  "source": "Carlo Rovelli, Seven Brief Lessons on Physics (Allen Lane, 2015)",
+  "takeaway": "Verschaff dir erst den Überblick, dann die Tiefe.",
+  "title": "Sieben kurze Lektionen für den Überblick."
+ },
+ {
+  "batch": "2026-W52",
+  "body": "Brian Greene stellt die Idee vor, dass Teilchen Schwingungen winziger Fäden sind und so Relativitätstheorie und Quantenphysik versöhnen könnten. Das Buch machte die Stringtheorie bekannt. Bis heute gibt es keinen experimentellen Beleg, Kritiker bemängeln die fehlende Überprüfbarkeit.",
+  "ch": "physik",
+  "id": "2026w52-835",
+  "level": "Buchimpuls",
+  "n": 835,
+  "source": "Brian Greene, The Elegant Universe (W. W. Norton, 1999)",
+  "takeaway": "Schönheit einer Theorie ist kein Beweis.",
+  "title": "Stringtheorie: elegant, aber unbewiesen."
+ },
+ {
+  "batch": "2026-W52",
+  "body": "Adam Becker erzählt die Geschichte der Deutungsstreits der Quantenmechanik, von Bohr und Einstein bis heute. Er argumentiert, dass die Kopenhagener Deutung sich aus Autorität und weniger aus Überzeugung durchsetzte. Das Buch ist journalistisch, die Wertung ist seine eigene Lesart der Geschichte.",
+  "ch": "physik",
+  "id": "2026w52-836",
+  "level": "Buchimpuls",
+  "n": 836,
+  "source": "Adam Becker, What Is Real? (Basic Books, 2018)",
+  "takeaway": "Frag, ob eine Lehrmeinung bewiesen oder nur gewohnt ist.",
+  "title": "Warum Physiker sich über die Quantenwelt streiten."
+ },
+ {
+  "batch": "2026-W52",
+  "body": "Sean Carroll verteidigt die Viele-Welten-Deutung von Hugh Everett: Die Wellenfunktion entwickelt sich immer weiter, und Messungen spalten die Wirklichkeit auf. Er argumentiert, das sei die einfachste Lesart der Quantenmechanik. Grenze: Verschiedene Deutungen sagen bisher dieselben Messergebnisse voraus, ein Experiment entscheidet nicht.",
+  "ch": "physik",
+  "id": "2026w52-837",
+  "level": "Buchimpuls",
+  "n": 837,
+  "source": "Sean Carroll, Something Deeply Hidden (Dutton, 2019)",
+  "takeaway": "Unterscheide zwischen Theorie und Deutung.",
+  "title": "Viele Welten: eine Deutung, kein Beweis."
+ },
+ {
+  "batch": "2026-W52",
+  "body": "Michelson und Morley verglichen 1887 mit einem Interferometer die Lichtgeschwindigkeit in verschiedenen Richtungen, um die Bewegung der Erde durch den Äther zu messen. Sie fanden keinen Unterschied. Dieses Nullergebnis bereitete den Boden für die spezielle Relativitätstheorie. Ein Nichtergebnis kann also wegweisend sein.",
+  "ch": "physik",
+  "id": "2026w52-838",
+  "level": "Studie",
+  "n": 838,
+  "source": "Michelson, Morley, American Journal of Science (1887)",
+  "takeaway": "Ein sauberes Nichtergebnis ist auch ein Ergebnis.",
+  "title": "Der Äther blieb aus."
+ },
+ {
+  "batch": "2026-W52",
+  "body": "Davisson und Germer ließen 1927 Elektronen an einem Nickelkristall streuen und fanden Beugungsmuster, wie man sie von Wellen kennt. Das stützte de Broglies Idee vom Wellencharakter der Materie. Der Nobelpreis ging 1937 an Davisson und G. P. Thomson, der das unabhängig an dünnen Folien zeigte.",
+  "ch": "physik",
+  "id": "2026w52-839",
+  "level": "Studie",
+  "n": 839,
+  "source": "Davisson, Germer, Physical Review (1927)",
+  "takeaway": "Teilchen und Welle sind zwei Seiten desselben Objekts.",
+  "title": "Elektronen verhalten sich wie Wellen."
+ },
+ {
+  "batch": "2026-W52",
+  "body": "Tonomura und sein Team schickten Elektronen einzeln durch ein Doppelspalt-Experiment. Jedes Elektron landete als Punkt, aber nach vielen Punkten entstand das Streifenmuster einer Welle. Es zeigt, dass jedes einzelne Teilchen mit sich selbst interferiert. Damit wurde das Gedankenexperiment endlich direkt sichtbar.",
+  "ch": "physik",
+  "id": "2026w52-840",
+  "level": "Studie",
+  "n": 840,
+  "source": "Tonomura u. a., American Journal of Physics (1989)",
+  "takeaway": "Aus vielen Zufallspunkten entsteht ein klares Muster.",
+  "title": "Auch einzelne Elektronen bilden ein Wellenmuster."
+ },
+ {
+  "batch": "2026-W52",
+  "body": "Aspect, Dalibard und Roger testeten 1982 die Bellsche Ungleichung mit verschränkten Photonen. Die Messwerte verletzten sie, was lokale verborgene Variablen ausschließt. Frühe Versuche hatten Schlupflöcher, die spätere Experimente ab 2015 schlossen. Aspect, Clauser und Zeilinger erhielten 2022 den Nobelpreis.",
+  "ch": "physik",
+  "id": "2026w52-841",
+  "level": "Studie",
+  "n": 841,
+  "source": "Aspect, Dalibard, Roger, Physical Review Letters (1982)",
+  "takeaway": "Ein Experiment kann Weltbilder ausschließen.",
+  "title": "Nichtlokalität im Labor: der Bell-Test."
+ },
+ {
+  "batch": "2026-W52",
+  "body": "Die Experimente ATLAS und CMS am CERN meldeten 2012 ein neues Teilchen mit einer Masse von etwa 125 Gigaelektronenvolt, passend zum Higgs-Boson. Es erklärt im Standardmodell, wie Elementarteilchen Masse erhalten. Der Nobelpreis ging 2013 an Englert und Higgs. Grenze: Dunkle Materie und Gravitation erklärt das Standardmodell weiterhin nicht.",
+  "ch": "physik",
+  "id": "2026w52-842",
+  "level": "Studie",
+  "n": 842,
+  "source": "ATLAS Collaboration, CMS Collaboration, Physics Letters B (2012)",
+  "takeaway": "Eine bestätigte Theorie kann trotzdem unvollständig sein.",
+  "title": "Das Higgs-Teilchen wurde 2012 entdeckt."
+ },
+ {
+  "batch": "2026-W52",
+  "body": "Ein Gedankenexperiment spielt eine Situation durch, ohne sie zu bauen. Ernst Mach beschrieb die Methode, Einstein und Galilei nutzten sie berühmt. Sie deckt Widersprüche in Annahmen auf. Grenze: Sie ersetzt keine Messung, sie zeigt nur, wo Annahmen nicht zusammenpassen.",
+  "ch": "physik",
+  "id": "2026w52-843",
+  "level": "Methode",
+  "n": 843,
+  "source": "Ernst Mach, Über Gedankenexperimente (1897)",
+  "steps": [
+   "Die Situation und die Annahmen klar beschreiben.",
+   "Einen Extremfall wählen.",
+   "Folgen Schritt für Schritt durchdenken.",
+   "Widersprüche zu den Annahmen suchen.",
+   "Eine überprüfbare Frage daraus ableiten."
+  ],
+  "takeaway": "Spiel den Fall durch, bevor du ihn aufbaust.",
+  "title": "Gedankenexperimente: Laborarbeit im Kopf."
+ },
+ {
+  "batch": "2026-W52",
+  "body": "Die Dimensionsanalyse prüft, ob Größen zusammenpassen, und leitet Zusammenhänge allein aus Einheiten ab. Nach dem Pi-Theorem von Buckingham lässt sich jedes physikalische Problem mit dimensionslosen Gruppen beschreiben. Damit schätzt du etwa die Schwingungsdauer eines Pendels, bis auf einen Zahlenfaktor.",
+  "ch": "physik",
+  "id": "2026w52-844",
+  "level": "Methode",
+  "n": 844,
+  "source": "Edgar Buckingham, Physical Review (1914)",
+  "steps": [
+   "Alle relevanten Größen aufschreiben.",
+   "Ihre Einheiten in Grundeinheiten zerlegen.",
+   "Dimensionslose Kombinationen bilden.",
+   "Den Zusammenhang als Potenzansatz formulieren.",
+   "Den Zahlenfaktor mit einer Messung bestimmen."
+  ],
+  "takeaway": "Wenn die Einheiten nicht stimmen, stimmt die Formel nicht.",
+  "title": "Dimensionsanalyse: Welche Formen sind überhaupt möglich?"
+ },
+ {
+  "batch": "2026-W52",
+  "body": "Sanjoy Mahajan empfiehlt, Rechnungen an einfachen Grenzfällen zu testen: Was passiert, wenn eine Größe null oder sehr groß ist? So erkennst du Fehler in Formeln, bevor du lange rechnest. Grenze: Ein bestandener Test beweist nicht, dass die Formel stimmt, ein nicht bestandener zeigt sicher einen Fehler.",
+  "ch": "physik",
+  "id": "2026w52-845",
+  "level": "Methode",
+  "n": 845,
+  "source": "Sanjoy Mahajan, Street-Fighting Mathematics (MIT Press, 2010)",
+  "steps": [
+   "Das Ergebnis oder die Formel hinschreiben.",
+   "Eine Größe auf null setzen und prüfen.",
+   "Dieselbe Größe sehr groß wählen und prüfen.",
+   "Symmetrien und Einheiten kontrollieren.",
+   "Bei Widerspruch den Rechenweg suchen."
+  ],
+  "takeaway": "Teste jede Formel an Extremfällen.",
+  "title": "Einfache Fälle zuerst prüfen."
+ },
+ {
+  "batch": "2026-W52",
+  "body": "John Taylor beschreibt in seinem Lehrbuch, wie du Unsicherheiten angibst und fortpflanzt. Jeder Messwert bekommt einen Fehlerbereich, und bei Rechnungen setzt sich der Fehler aus den Teilfehlern zusammen. Ohne diese Angabe kannst du Ergebnisse nicht vergleichen oder gegen eine Theorie testen.",
+  "ch": "physik",
+  "id": "2026w52-846",
+  "level": "Methode",
+  "n": 846,
+  "source": "John R. Taylor, An Introduction to Error Analysis (University Science Books, 1982)",
+  "steps": [
+   "Messung mehrfach wiederholen.",
+   "Mittelwert und Streuung bestimmen.",
+   "Systematische Fehler einkreisen.",
+   "Unsicherheit bei Rechnungen fortpflanzen.",
+   "Ergebnis mit Fehlerbereich angeben."
+  ],
+  "takeaway": "Gib Messwert und Unsicherheit immer zusammen an.",
+  "title": "Eine Messung ohne Unsicherheit ist keine Messung."
+ },
+ {
+  "batch": "2026-W52",
+  "body": "Karl Popper schlug vor, wissenschaftliche Aussagen daran zu messen, ob sie widerlegt werden können. Eine Hypothese, die jedes Ergebnis erklärt, sagt nichts. Du suchst deshalb Tests, die sie ernsthaft gefährden. Grenze: In der Praxis geben Forschende Theorien selten nach einem einzigen Widerspruch auf.",
+  "ch": "physik",
+  "id": "2026w52-847",
+  "level": "Methode",
+  "n": 847,
+  "source": "Karl Popper, Logik der Forschung (Springer, 1934)",
+  "steps": [
+   "Die Hypothese in einem klaren Satz formulieren.",
+   "Fragen, welches Ergebnis sie widerlegen würde.",
+   "Einen Test wählen, der das Risiko trägt.",
+   "Den Test durchführen.",
+   "Hypothese bei Widerlegung ändern oder verwerfen."
+  ],
+  "takeaway": "Gute Hypothesen riskieren etwas.",
+  "title": "Formuliere deine Hypothese so, dass sie scheitern kann."
  }
 ]
